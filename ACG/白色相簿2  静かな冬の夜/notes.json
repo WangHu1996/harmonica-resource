@@ -1,0 +1,1272 @@
+{
+  "format_version": "v1.0",
+  "title": "白色相簿2  静かな冬の夜",
+  "calibrated": true,
+  "calibrated_phrases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "duration": 96.592,
+  "beat_seconds": 0.7060000000000001,
+  "meter": 4.0,
+  "source_shift": 12,
+  "original": "静かな冬の夜 原曲+伴奏.mp3",
+  "backing": "静かな冬の夜 原曲+伴奏.mp3",
+  "intro_seconds": 0.46,
+  "beat_phase": 0.069907,
+  "rhythm_zero": 0.0699,
+  "common_offset_seconds": 0.0,
+  "review_sync_seconds": 0,
+  "timing_edited": true,
+  "layout": {
+    "placement": "center",
+    "font_size": 60,
+    "y": 873,
+    "row_gap": 103,
+    "accidental_scale": 0.65,
+    "badge": true
+  },
+  "auto_inputs": {
+    "files": [
+      "a639f3b7341c2666d61ca977d55791cd35d15032e11c83f7684e99082a15e742",
+      "bc2c58663fc27be8e423b4f7a7348003ec632f79138a74bcefcc9b2bffcd7b53",
+      "bc2c58663fc27be8e423b4f7a7348003ec632f79138a74bcefcc9b2bffcd7b53",
+      null
+    ],
+    "bpm": null,
+    "source_shift": null
+  },
+  "notes": [
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 1,
+      "start": 0.5994,
+      "end": 1.3054,
+      "backing_pitch": 69,
+      "beat_start": 0.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 1,
+      "start": 1.3054,
+      "end": 2.3644,
+      "backing_pitch": 76,
+      "beat_start": 1.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 1,
+      "start": 2.3644,
+      "end": 3.4234,
+      "backing_pitch": 74,
+      "beat_start": 3.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 1,
+      "start": 3.4234,
+      "end": 4.1294,
+      "backing_pitch": 69,
+      "beat_start": 4.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 1,
+      "start": 4.1294,
+      "end": 5.1884,
+      "backing_pitch": 76,
+      "beat_start": 5.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 1,
+      "start": 5.1884,
+      "end": 6.2474,
+      "backing_pitch": 74,
+      "beat_start": 7.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 1,
+      "start": 6.2474,
+      "end": 6.9534,
+      "backing_pitch": 69,
+      "beat_start": 8.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 1,
+      "start": 6.9534,
+      "end": 7.6594,
+      "backing_pitch": 76,
+      "beat_start": 9.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 1,
+      "start": 7.6594,
+      "end": 8.3654,
+      "backing_pitch": 74,
+      "beat_start": 10.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 1,
+      "start": 8.3654,
+      "end": 9.0714,
+      "backing_pitch": 73,
+      "beat_start": 11.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 1,
+      "start": 9.0714,
+      "end": 9.7774,
+      "backing_pitch": 76,
+      "beat_start": 12.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 1,
+      "start": 9.7774,
+      "end": 11.1894,
+      "backing_pitch": 74,
+      "beat_start": 13.75,
+      "beats": 2.0
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 2,
+      "start": 11.8954,
+      "end": 12.6014,
+      "backing_pitch": 69,
+      "beat_start": 16.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 2,
+      "start": 12.6014,
+      "end": 13.6604,
+      "backing_pitch": 76,
+      "beat_start": 17.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 2,
+      "start": 13.6604,
+      "end": 14.7194,
+      "backing_pitch": 74,
+      "beat_start": 19.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 2,
+      "start": 14.7194,
+      "end": 15.4254,
+      "backing_pitch": 69,
+      "beat_start": 20.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 2,
+      "start": 15.4254,
+      "end": 16.4844,
+      "backing_pitch": 76,
+      "beat_start": 21.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 2,
+      "start": 16.4844,
+      "end": 17.5434,
+      "backing_pitch": 74,
+      "beat_start": 23.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 2,
+      "start": 17.5434,
+      "end": 18.2494,
+      "backing_pitch": 69,
+      "beat_start": 24.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 2,
+      "start": 18.2494,
+      "end": 19.6614,
+      "backing_pitch": 76,
+      "beat_start": 25.75,
+      "beats": 2.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 2,
+      "start": 19.6614,
+      "end": 20.3674,
+      "backing_pitch": 76,
+      "beat_start": 27.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 2,
+      "start": 20.3674,
+      "end": 21.0734,
+      "backing_pitch": 73,
+      "beat_start": 28.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 59,
+      "label": "(7)",
+      "phrase": 2,
+      "start": 21.0734,
+      "end": 23.1914,
+      "backing_pitch": 71,
+      "beat_start": 29.75,
+      "beats": 3.0
+    },
+    {
+      "pitch": 59,
+      "label": "(7)",
+      "phrase": 3,
+      "start": 23.5444,
+      "end": 23.8974,
+      "backing_pitch": 71,
+      "beat_start": 33.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 3,
+      "start": 23.8974,
+      "end": 24.6034,
+      "backing_pitch": 78,
+      "beat_start": 33.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 59,
+      "label": "(7)",
+      "phrase": 3,
+      "start": 24.6034,
+      "end": 24.9564,
+      "backing_pitch": 71,
+      "beat_start": 34.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 3,
+      "start": 24.9564,
+      "end": 26.3684,
+      "backing_pitch": 76,
+      "beat_start": 35.25,
+      "beats": 2.0
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 3,
+      "start": 26.3684,
+      "end": 26.7214,
+      "backing_pitch": 69,
+      "beat_start": 37.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 3,
+      "start": 26.7214,
+      "end": 27.4274,
+      "backing_pitch": 76,
+      "beat_start": 37.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 3,
+      "start": 27.4274,
+      "end": 27.7804,
+      "backing_pitch": 69,
+      "beat_start": 38.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 3,
+      "start": 27.7804,
+      "end": 28.8394,
+      "backing_pitch": 74,
+      "beat_start": 39.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 4,
+      "start": 28.8394,
+      "end": 29.1924,
+      "backing_pitch": 74,
+      "beat_start": 40.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 4,
+      "start": 29.1924,
+      "end": 29.5454,
+      "backing_pitch": 73,
+      "beat_start": 41.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 59,
+      "label": "(7)",
+      "phrase": 4,
+      "start": 29.5454,
+      "end": 29.8984,
+      "backing_pitch": 71,
+      "beat_start": 41.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 4,
+      "start": 29.8984,
+      "end": 30.2514,
+      "backing_pitch": 73,
+      "beat_start": 42.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 4,
+      "start": 30.2514,
+      "end": 30.6044,
+      "backing_pitch": 74,
+      "beat_start": 42.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 4,
+      "start": 30.6044,
+      "end": 31.6634,
+      "backing_pitch": 76,
+      "beat_start": 43.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 4,
+      "start": 31.6634,
+      "end": 32.0164,
+      "backing_pitch": 76,
+      "beat_start": 44.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 4,
+      "start": 32.0164,
+      "end": 32.3694,
+      "backing_pitch": 78,
+      "beat_start": 45.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 67,
+      "label": "5",
+      "phrase": 4,
+      "start": 32.3694,
+      "end": 32.7224,
+      "backing_pitch": 79,
+      "beat_start": 45.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 4,
+      "start": 32.7224,
+      "end": 33.0754,
+      "backing_pitch": 78,
+      "beat_start": 46.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 4,
+      "start": 33.0754,
+      "end": 33.4284,
+      "backing_pitch": 76,
+      "beat_start": 46.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 4,
+      "start": 33.4284,
+      "end": 34.4874,
+      "backing_pitch": 78,
+      "beat_start": 47.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 5,
+      "start": 34.4874,
+      "end": 34.8404,
+      "backing_pitch": 74,
+      "beat_start": 48.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 5,
+      "start": 34.8404,
+      "end": 35.1934,
+      "backing_pitch": 76,
+      "beat_start": 49.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 5,
+      "start": 35.1934,
+      "end": 35.8994,
+      "backing_pitch": 78,
+      "beat_start": 49.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 59,
+      "label": "(7)",
+      "phrase": 5,
+      "start": 35.8994,
+      "end": 36.2524,
+      "backing_pitch": 71,
+      "beat_start": 50.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 5,
+      "start": 36.2524,
+      "end": 36.9584,
+      "backing_pitch": 76,
+      "beat_start": 51.25,
+      "beats": 1.0
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 5,
+      "start": 37.3114,
+      "end": 37.6644,
+      "backing_pitch": 73,
+      "beat_start": 52.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 5,
+      "start": 37.6644,
+      "end": 38.0174,
+      "backing_pitch": 74,
+      "beat_start": 53.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 5,
+      "start": 38.0174,
+      "end": 38.7234,
+      "backing_pitch": 76,
+      "beat_start": 53.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 5,
+      "start": 38.7234,
+      "end": 39.0764,
+      "backing_pitch": 69,
+      "beat_start": 54.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 5,
+      "start": 39.0764,
+      "end": 39.7824,
+      "backing_pitch": 74,
+      "beat_start": 55.25,
+      "beats": 1.0
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 6,
+      "start": 40.1354,
+      "end": 40.4884,
+      "backing_pitch": 74,
+      "beat_start": 56.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 6,
+      "start": 40.4884,
+      "end": 40.8414,
+      "backing_pitch": 76,
+      "beat_start": 57.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 6,
+      "start": 40.8414,
+      "end": 41.5474,
+      "backing_pitch": 78,
+      "beat_start": 57.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 6,
+      "start": 41.5474,
+      "end": 42.2534,
+      "backing_pitch": 76,
+      "beat_start": 58.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 6,
+      "start": 42.2534,
+      "end": 42.9594,
+      "backing_pitch": 74,
+      "beat_start": 59.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 58,
+      "label": "(#6)",
+      "phrase": 6,
+      "start": 42.9594,
+      "end": 43.6654,
+      "backing_pitch": 70,
+      "beat_start": 60.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 57,
+      "label": "(6)",
+      "phrase": 6,
+      "start": 43.6654,
+      "end": 45.0774,
+      "backing_pitch": 69,
+      "beat_start": 61.75,
+      "beats": 2.0
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 8,
+      "start": 48.6074,
+      "end": 48.9604,
+      "backing_pitch": 74,
+      "beat_start": 68.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 8,
+      "start": 48.9604,
+      "end": 49.3134,
+      "backing_pitch": 76,
+      "beat_start": 69.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 8,
+      "start": 49.3134,
+      "end": 50.3724,
+      "backing_pitch": 78,
+      "beat_start": 69.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 8,
+      "start": 50.3724,
+      "end": 50.7254,
+      "backing_pitch": 81,
+      "beat_start": 71.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 74,
+      "label": "【2",
+      "phrase": 8,
+      "start": 50.7254,
+      "end": 51.0784,
+      "backing_pitch": 86,
+      "beat_start": 71.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 73,
+      "label": "#1】",
+      "phrase": 8,
+      "start": 51.0784,
+      "end": 51.4314,
+      "backing_pitch": 85,
+      "beat_start": 72.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 8,
+      "start": 51.4314,
+      "end": 51.7844,
+      "backing_pitch": 81,
+      "beat_start": 72.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 8,
+      "start": 51.7844,
+      "end": 52.1374,
+      "backing_pitch": 76,
+      "beat_start": 73.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 8,
+      "start": 52.1374,
+      "end": 53.1964,
+      "backing_pitch": 78,
+      "beat_start": 73.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 8,
+      "start": 53.1964,
+      "end": 54.2554,
+      "backing_pitch": 76,
+      "beat_start": 75.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 9,
+      "start": 54.2554,
+      "end": 54.6084,
+      "backing_pitch": 73,
+      "beat_start": 76.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 9,
+      "start": 54.6084,
+      "end": 54.9614,
+      "backing_pitch": 74,
+      "beat_start": 77.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 9,
+      "start": 54.9614,
+      "end": 56.0204,
+      "backing_pitch": 76,
+      "beat_start": 77.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 9,
+      "start": 56.0204,
+      "end": 56.3734,
+      "backing_pitch": 81,
+      "beat_start": 79.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 74,
+      "label": "【2",
+      "phrase": 9,
+      "start": 56.3734,
+      "end": 56.7264,
+      "backing_pitch": 86,
+      "beat_start": 79.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 73,
+      "label": "#1】",
+      "phrase": 9,
+      "start": 56.7264,
+      "end": 57.0794,
+      "backing_pitch": 85,
+      "beat_start": 80.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 9,
+      "start": 57.0794,
+      "end": 57.4324,
+      "backing_pitch": 81,
+      "beat_start": 80.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 9,
+      "start": 57.4324,
+      "end": 57.7854,
+      "backing_pitch": 78,
+      "beat_start": 81.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 9,
+      "start": 57.7854,
+      "end": 58.8444,
+      "backing_pitch": 76,
+      "beat_start": 81.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 9,
+      "start": 58.8444,
+      "end": 59.9034,
+      "backing_pitch": 74,
+      "beat_start": 83.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 10,
+      "start": 59.9034,
+      "end": 60.2564,
+      "backing_pitch": 74,
+      "beat_start": 84.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 10,
+      "start": 60.2564,
+      "end": 60.6094,
+      "backing_pitch": 73,
+      "beat_start": 85.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 59,
+      "label": "7)",
+      "phrase": 10,
+      "start": 60.6094,
+      "end": 62.0214,
+      "backing_pitch": 71,
+      "beat_start": 85.75,
+      "beats": 2.0
+    },
+    {
+      "pitch": 59,
+      "label": "(7)",
+      "phrase": 10,
+      "start": 62.3744,
+      "end": 62.7274,
+      "backing_pitch": 71,
+      "beat_start": 88.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 10,
+      "start": 62.7274,
+      "end": 63.0804,
+      "backing_pitch": 73,
+      "beat_start": 88.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 10,
+      "start": 63.0804,
+      "end": 63.4334,
+      "backing_pitch": 74,
+      "beat_start": 89.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 10,
+      "start": 63.4334,
+      "end": 64.4924,
+      "backing_pitch": 76,
+      "beat_start": 89.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 10,
+      "start": 64.4924,
+      "end": 65.5514,
+      "backing_pitch": 81,
+      "beat_start": 91.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 11,
+      "start": 65.5514,
+      "end": 65.9044,
+      "backing_pitch": 76,
+      "beat_start": 92.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 11,
+      "start": 65.9044,
+      "end": 66.2574,
+      "backing_pitch": 78,
+      "beat_start": 93.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 67,
+      "label": "5",
+      "phrase": 11,
+      "start": 66.2574,
+      "end": 67.3164,
+      "backing_pitch": 79,
+      "beat_start": 93.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 67,
+      "label": "5",
+      "phrase": 11,
+      "start": 67.3164,
+      "end": 68.3754,
+      "backing_pitch": 79,
+      "beat_start": 95.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 11,
+      "start": 68.3754,
+      "end": 69.0814,
+      "backing_pitch": 81,
+      "beat_start": 96.75,
+      "beats": 1.0
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 11,
+      "start": 69.0814,
+      "end": 70.1404,
+      "backing_pitch": 78,
+      "beat_start": 97.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 12,
+      "start": 71.1994,
+      "end": 71.5524,
+      "backing_pitch": 74,
+      "beat_start": 100.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 12,
+      "start": 71.5524,
+      "end": 71.9054,
+      "backing_pitch": 76,
+      "beat_start": 101.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 12,
+      "start": 71.9054,
+      "end": 72.9644,
+      "backing_pitch": 78,
+      "beat_start": 101.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 12,
+      "start": 72.9644,
+      "end": 73.3174,
+      "backing_pitch": 81,
+      "beat_start": 103.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 74,
+      "label": "【2",
+      "phrase": 12,
+      "start": 73.3174,
+      "end": 73.6704,
+      "backing_pitch": 86,
+      "beat_start": 103.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 73,
+      "label": "#1】",
+      "phrase": 12,
+      "start": 73.6704,
+      "end": 74.0234,
+      "backing_pitch": 85,
+      "beat_start": 104.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 12,
+      "start": 74.0234,
+      "end": 74.3764,
+      "backing_pitch": 81,
+      "beat_start": 104.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 12,
+      "start": 74.3764,
+      "end": 74.7294,
+      "backing_pitch": 76,
+      "beat_start": 105.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 12,
+      "start": 74.7294,
+      "end": 75.7884,
+      "backing_pitch": 78,
+      "beat_start": 105.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 12,
+      "start": 75.7884,
+      "end": 76.8474,
+      "backing_pitch": 76,
+      "beat_start": 107.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 13,
+      "start": 76.8474,
+      "end": 77.2004,
+      "backing_pitch": 73,
+      "beat_start": 108.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 13,
+      "start": 77.2004,
+      "end": 77.5534,
+      "backing_pitch": 74,
+      "beat_start": 109.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 13,
+      "start": 77.5534,
+      "end": 78.6124,
+      "backing_pitch": 76,
+      "beat_start": 109.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 13,
+      "start": 78.6124,
+      "end": 78.9654,
+      "backing_pitch": 81,
+      "beat_start": 111.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 74,
+      "label": "【2",
+      "phrase": 13,
+      "start": 78.9654,
+      "end": 79.3184,
+      "backing_pitch": 86,
+      "beat_start": 111.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 73,
+      "label": "#1】",
+      "phrase": 13,
+      "start": 79.3184,
+      "end": 79.6714,
+      "backing_pitch": 85,
+      "beat_start": 112.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 69,
+      "label": "6",
+      "phrase": 13,
+      "start": 79.6714,
+      "end": 80.0244,
+      "backing_pitch": 81,
+      "beat_start": 112.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 13,
+      "start": 80.0244,
+      "end": 80.3774,
+      "backing_pitch": 78,
+      "beat_start": 113.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 13,
+      "start": 80.3774,
+      "end": 81.4364,
+      "backing_pitch": 76,
+      "beat_start": 113.75,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 13,
+      "start": 81.4364,
+      "end": 82.4954,
+      "backing_pitch": 74,
+      "beat_start": 115.25,
+      "beats": 1.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 14,
+      "start": 82.4954,
+      "end": 82.8484,
+      "backing_pitch": 74,
+      "beat_start": 116.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 14,
+      "start": 82.8484,
+      "end": 83.2014,
+      "backing_pitch": 73,
+      "beat_start": 117.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 14,
+      "start": 83.2014,
+      "end": 84.6134,
+      "backing_pitch": 74,
+      "beat_start": 117.75,
+      "beats": 2.0
+    },
+    {
+      "pitch": 64,
+      "label": "3",
+      "phrase": 14,
+      "start": 84.6134,
+      "end": 86.0254,
+      "backing_pitch": 76,
+      "beat_start": 119.75,
+      "beats": 2.0
+    },
+    {
+      "pitch": 66,
+      "label": "#4",
+      "phrase": 14,
+      "start": 86.0254,
+      "end": 88.8494,
+      "backing_pitch": 78,
+      "beat_start": 121.75,
+      "beats": 4.0
+    },
+    {
+      "pitch": 61,
+      "label": "#1",
+      "phrase": 14,
+      "start": 90.9674,
+      "end": 91.3204,
+      "backing_pitch": 73,
+      "beat_start": 128.75,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 14,
+      "start": 91.3204,
+      "end": 91.6734,
+      "backing_pitch": 74,
+      "beat_start": 129.25,
+      "beats": 0.5
+    },
+    {
+      "pitch": 62,
+      "label": "2",
+      "phrase": 14,
+      "start": 91.6734,
+      "end": 93.7914,
+      "backing_pitch": 74,
+      "beat_start": 129.75,
+      "beats": 3.0
+    }
+  ]
+}
